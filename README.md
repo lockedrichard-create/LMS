@@ -1,2 +1,2 @@
 # LMS
-LAB
+This lab was created by Arkadi.
